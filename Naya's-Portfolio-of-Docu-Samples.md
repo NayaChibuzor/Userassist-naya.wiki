@@ -7,4 +7,4 @@ Here is my documentation
 
 ![This is a mediocre TMNT](https://github.com/NayaChibuzor/Userassist-naya/blob/main/real%20tmnt.png)
 
-[chibuzorfavour28@gmail.com](mailtochibuzorfavour28@gmail.com)
+[chibuzorfavour28@gmail.com](mailto:chibuzorfavour28@gmail.com)
